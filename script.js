@@ -14,6 +14,7 @@ const defaultPlaces = [
   { name: "Munique", country: "Alemanha", type: "city", coords: [48.1351, 11.5820] },
   { name: "Konstanz", country: "Alemanha", type: "city", coords: [47.6779, 9.1732] },
   { name: "Colônia", country: "Alemanha", type: "city", coords: [50.9375, 6.9603] },
+  { name: "Berlim", country: "Alemanha", type: "city", coords: [52.5200, 13.4050] },
   { name: "Schwangau / Füssen", country: "Alemanha", type: "city", coords: [47.5576, 10.7498] },
 
   { name: "Paris", country: "França", type: "city", coords: [48.8566, 2.3522] },
@@ -34,6 +35,7 @@ const defaultPlaces = [
   { name: "Kreuzlingen", country: "Suíça", type: "city", coords: [47.6505, 9.1750] },
 
   { name: "Salzburg", country: "Áustria", type: "city", coords: [47.8095, 13.0550] },
+  { name: "Viena", country: "Áustria", type: "city", coords: [48.2082, 16.3738] },
   { name: "Praga", country: "República Tcheca", type: "city", coords: [50.0755, 14.4378] },
   { name: "Luxemburgo", country: "Luxemburgo", type: "city", coords: [49.6116, 6.1319] },
   { name: "Budapeste", country: "Hungria", type: "city", coords: [47.4979, 19.0402] },
