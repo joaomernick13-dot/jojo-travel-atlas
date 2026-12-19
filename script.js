@@ -36,6 +36,9 @@ const defaultPlaces = [
   { name: "Salzburg", country: "Áustria", type: "city", coords: [47.8095, 13.0550] },
   { name: "Praga", country: "República Tcheca", type: "city", coords: [50.0755, 14.4378] },
   { name: "Luxemburgo", country: "Luxemburgo", type: "city", coords: [49.6116, 6.1319] },
+  { name: "Budapeste", country: "Hungria", type: "city", coords: [47.4979, 19.0402] },
+  { name: "Cracóvia", country: "Polônia", type: "city", coords: [50.0647, 19.9450] },
+  { name: "Auschwitz", country: "Polônia", type: "city", coords: [50.0344, 19.1783] },
 
   { name: "Amsterdam", country: "Países Baixos", type: "city", coords: [52.3676, 4.9041] },
   { name: "Rotterdam", country: "Países Baixos", type: "city", coords: [51.9244, 4.4777] },
@@ -107,6 +110,8 @@ const visitedCountryNames = [
   "Czechia",
   "Czech Republic",
   "Luxembourg",
+  "Hungary",
+  "Poland",
   "Netherlands",
   "Belgium",
   "Mexico",
