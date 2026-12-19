@@ -41,6 +41,7 @@ const defaultPlaces = [
   { name: "Budapeste", country: "Hungria", type: "city", coords: [47.4979, 19.0402] },
   { name: "Cracóvia", country: "Polônia", type: "city", coords: [50.0647, 19.9450] },
   { name: "Auschwitz", country: "Polônia", type: "city", coords: [50.0344, 19.1783] },
+  { name: "Corfu", country: "Grécia", type: "city", coords: [39.6243, 19.9217] },
 
   { name: "Amsterdam", country: "Países Baixos", type: "city", coords: [52.3676, 4.9041] },
   { name: "Rotterdam", country: "Países Baixos", type: "city", coords: [51.9244, 4.4777] },
@@ -114,6 +115,7 @@ const visitedCountryNames = [
   "Luxembourg",
   "Hungary",
   "Poland",
+  "Greece",
   "Netherlands",
   "Belgium",
   "Mexico",
